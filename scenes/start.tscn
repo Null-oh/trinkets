@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c5gmfy4ym6ign"]
+
+[ext_resource type="Script" uid="uid://d1fpboswsyp6" path="res://scripts/start.gd" id="1_jaeev"]
+
+[node name="start" type="Node2D" unique_id=69967112]
+script = ExtResource("1_jaeev")
+
+[node name="Button" type="Button" parent="." unique_id=1238932310]
+offset_left = 353.0
+offset_top = 194.0
+offset_right = 649.0
+offset_bottom = 426.0
+text = "start"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

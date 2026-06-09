@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dxrk1a1wx4dqv"]
+
+[ext_resource type="Script" uid="uid://bw4dm1koe2hwv" path="res://objects/object_scripts/button.gd" id="1_0nrqi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gqmb5"]
+
+[node name="Button" type="StaticBody2D" unique_id=889697322]
+script = ExtResource("1_0nrqi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2110285300]
+region_rect = Rect2(24, 34, 127, 130)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1871033879]
+shape = SubResource("CircleShape2D_gqmb5")

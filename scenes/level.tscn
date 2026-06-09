@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://t6o8elya313f"]
+
+[ext_resource type="Texture2D" uid="uid://cwt7baagiyywx" path="res://media/windows_xp_bliss-wide.jpg" id="1_2q6dc"]
+[ext_resource type="Script" uid="uid://c8mvtgha5s7md" path="res://scripts/spawner.gd" id="2_w7c3h"]
+[ext_resource type="PackedScene" uid="uid://c7ueelnmmy3t7" path="res://objects/all_buttons.tscn" id="3_w8frs"]
+
+[node name="Level" type="Node2D" unique_id=1750071193]
+
+[node name="bg" type="Sprite2D" parent="." unique_id=780441787]
+texture = ExtResource("1_2q6dc")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=39939239]
+zoom = Vector2(0.6, 0.6)
+
+[node name="spawner" type="Node2D" parent="." unique_id=1229643172]
+script = ExtResource("2_w7c3h")
+trinket_scene = ExtResource("3_w8frs")

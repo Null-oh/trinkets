@@ -1,0 +1,706 @@
+[gd_scene format=3 uid="uid://c7ueelnmmy3t7"]
+
+[ext_resource type="Script" uid="uid://bq1brtupqp52h" path="res://objects/object_scripts/all_buttons.gd" id="1_bikko"]
+[ext_resource type="Texture2D" uid="uid://bsvur8gqyqqt1" path="res://media/png/buttons/Tumblr_l_188902775612468.png" id="2_oxald"]
+[ext_resource type="Texture2D" uid="uid://tbdf0wuqugox" path="res://media/png/buttons/Tumblr_l_188904955087780.png" id="3_18w41"]
+[ext_resource type="Texture2D" uid="uid://bm7pxgpvtgvid" path="res://media/png/buttons/Tumblr_l_188906767831477.png" id="4_o1mo0"]
+[ext_resource type="Texture2D" uid="uid://chqj32mivtpi1" path="res://media/png/buttons/Tumblr_l_188908443267987.png" id="5_0k5cs"]
+[ext_resource type="Texture2D" uid="uid://3uhv7amwhdqs" path="res://media/png/buttons/Tumblr_l_188910331765746.png" id="6_iaqgq"]
+[ext_resource type="Texture2D" uid="uid://cpc8q2nvmqmn3" path="res://media/png/buttons/Tumblr_l_188913543336578.png" id="7_qks6h"]
+[ext_resource type="Texture2D" uid="uid://cgybh06tx1tdn" path="res://media/png/buttons/Tumblr_l_188915942045328.png" id="8_5tixl"]
+[ext_resource type="Texture2D" uid="uid://dvymxhx36uigq" path="res://media/png/buttons/Tumblr_l_188918317848400.png" id="9_lqxtl"]
+[ext_resource type="Texture2D" uid="uid://dt1lv7457v4j8" path="res://media/png/buttons/Tumblr_l_189539022326861.png" id="10_yf4te"]
+[ext_resource type="Texture2D" uid="uid://b85s45xup6nhi" path="res://media/png/buttons/Tumblr_l_189541382298943.png" id="11_y4amj"]
+[ext_resource type="Texture2D" uid="uid://dmm5tbqw0mypc" path="res://media/png/buttons/Tumblr_l_189543630955713.png" id="12_sf716"]
+[ext_resource type="Texture2D" uid="uid://jb8cha38sci1" path="res://media/png/buttons/Tumblr_l_189869952214182.png" id="13_uts4x"]
+[ext_resource type="Texture2D" uid="uid://bqm3vbi1togem" path="res://media/png/buttons/regioned/buttons_00.png" id="14_be360"]
+[ext_resource type="Texture2D" uid="uid://dh0g8na0otqtd" path="res://media/png/buttons/regioned/buttons_01.png" id="15_o8dti"]
+[ext_resource type="Texture2D" uid="uid://d1y80q2wqaqyl" path="res://media/png/buttons/regioned/buttons_02.png" id="16_nalxv"]
+[ext_resource type="Texture2D" uid="uid://dy6iywfuhhlli" path="res://media/png/buttons/regioned/buttons_03.png" id="17_ta7vq"]
+[ext_resource type="Texture2D" uid="uid://kjhpnacydu77" path="res://media/png/buttons/regioned/buttons_04.png" id="18_krqg8"]
+[ext_resource type="Texture2D" uid="uid://cfygwd73y7skl" path="res://media/png/buttons/regioned/buttons_05.png" id="19_wxmpt"]
+[ext_resource type="Texture2D" uid="uid://cfjngs8f0snx8" path="res://media/png/buttons/regioned/buttons_06.png" id="20_saywi"]
+[ext_resource type="Texture2D" uid="uid://c8xfkrrpj1hfq" path="res://media/png/buttons/regioned/buttons_07.png" id="21_bvs4t"]
+[ext_resource type="Texture2D" uid="uid://cwbt81jaomqqg" path="res://media/png/buttons/regioned/buttons_08.png" id="22_d477p"]
+[ext_resource type="Texture2D" uid="uid://dq4dm5kxc7l0n" path="res://media/png/buttons/regioned/buttons_09.png" id="23_2wtp3"]
+[ext_resource type="Texture2D" uid="uid://2vshkwekqpna" path="res://media/png/buttons/regioned/buttons_10.png" id="24_rhipk"]
+[ext_resource type="Texture2D" uid="uid://dm3aklth5ifm3" path="res://media/png/buttons/regioned/buttons_11.png" id="25_88lpa"]
+[ext_resource type="Texture2D" uid="uid://bv60gd7u8kldb" path="res://media/png/buttons/regioned/buttons_12.png" id="26_5osju"]
+[ext_resource type="Texture2D" uid="uid://ba1joerh86n26" path="res://media/png/buttons/regioned/buttons_13.png" id="27_edh72"]
+[ext_resource type="Texture2D" uid="uid://dghnukxauxbr5" path="res://media/png/buttons/regioned/buttons_14.png" id="28_57jt5"]
+[ext_resource type="Texture2D" uid="uid://bhfoops5groct" path="res://media/png/buttons/regioned/buttons_15.png" id="29_vbuyy"]
+[ext_resource type="Texture2D" uid="uid://bf0gshjucb660" path="res://media/png/buttons/regioned/buttons_16.png" id="30_u2iga"]
+[ext_resource type="Texture2D" uid="uid://cf66i5knh0d8d" path="res://media/png/buttons/regioned/buttons_17.png" id="31_ox5ol"]
+[ext_resource type="Texture2D" uid="uid://ba5v252rs6sxs" path="res://media/png/buttons/regioned/buttons_18.png" id="32_6np3x"]
+[ext_resource type="Texture2D" uid="uid://ng52621dykjt" path="res://media/png/buttons/regioned/buttons_19.png" id="33_s6phb"]
+[ext_resource type="Texture2D" uid="uid://cuebgcekymii7" path="res://media/png/buttons/regioned/buttons_20.png" id="34_ps4gr"]
+[ext_resource type="Texture2D" uid="uid://dtb3nt7asl0kg" path="res://media/png/buttons/regioned/buttons_21.png" id="35_x5jca"]
+[ext_resource type="Texture2D" uid="uid://n3s02gc34xkt" path="res://media/png/buttons/regioned/buttons_22.png" id="36_eivje"]
+[ext_resource type="Texture2D" uid="uid://byaor4fw7cyju" path="res://media/png/buttons/regioned/buttons_23.png" id="37_4prdi"]
+[ext_resource type="Texture2D" uid="uid://40uevs8sc8ln" path="res://media/png/buttons/regioned/buttons_24.png" id="38_6xhxa"]
+[ext_resource type="Texture2D" uid="uid://cj3g25gimapnm" path="res://media/png/buttons/regioned/buttons_25.png" id="39_llx3o"]
+[ext_resource type="Texture2D" uid="uid://cgqmqjs1gy6pm" path="res://media/png/buttons/regioned/buttons_26.png" id="40_p1f22"]
+[ext_resource type="Texture2D" uid="uid://b64bsr226guje" path="res://media/png/buttons/regioned/buttons_27.png" id="41_u04i5"]
+[ext_resource type="Texture2D" uid="uid://djx3u0d5d2npx" path="res://media/png/buttons/regioned/buttons_28.png" id="42_klhb4"]
+[ext_resource type="Texture2D" uid="uid://di27dfcwf7slp" path="res://media/png/buttons/regioned/buttons_29.png" id="43_64s4e"]
+[ext_resource type="Texture2D" uid="uid://bbncvoyaxhpgw" path="res://media/png/buttons/regioned/buttons_30.png" id="44_ht5cx"]
+[ext_resource type="Texture2D" uid="uid://dsvdwss0pk7a" path="res://media/png/buttons/regioned/buttons_31.png" id="45_lbn1y"]
+[ext_resource type="Texture2D" uid="uid://gq850iracxem" path="res://media/png/buttons/regioned/buttons_32.png" id="46_lg5n8"]
+[ext_resource type="Texture2D" uid="uid://c01layj16oty4" path="res://media/png/buttons/regioned/buttons_33.png" id="47_k7or2"]
+[ext_resource type="Texture2D" uid="uid://cnfur5luo6835" path="res://media/png/buttons/regioned/buttons_34.png" id="48_l1r4g"]
+[ext_resource type="Texture2D" uid="uid://dh2foycctisnv" path="res://media/png/buttons/regioned/buttons_35.png" id="49_k2sku"]
+[ext_resource type="Texture2D" uid="uid://cbh02fktuihns" path="res://media/png/buttons/regioned/buttons_36.png" id="50_bqm48"]
+[ext_resource type="Texture2D" uid="uid://cg10qik340c2" path="res://media/png/buttons/regioned/buttons_37.png" id="51_p4ytg"]
+[ext_resource type="Texture2D" uid="uid://brgei4s5mkcn1" path="res://media/png/buttons/regioned/buttons_38.png" id="52_c324x"]
+[ext_resource type="Texture2D" uid="uid://bav7ulhaie5ev" path="res://media/png/buttons/regioned/buttons_39.png" id="53_siqom"]
+[ext_resource type="Texture2D" uid="uid://j8orad5xn7la" path="res://media/png/buttons/regioned/buttons_40.png" id="54_gwnxs"]
+[ext_resource type="Texture2D" uid="uid://dcy52nluq2pjg" path="res://media/png/buttons/regioned/buttons_41.png" id="55_ox2rt"]
+[ext_resource type="Texture2D" uid="uid://0dep1wlwmjul" path="res://media/png/buttons/regioned/buttons_42.png" id="56_ou42w"]
+[ext_resource type="Texture2D" uid="uid://bvdyrmr6yplkd" path="res://media/png/buttons/regioned/buttons_43.png" id="57_0e74d"]
+[ext_resource type="Texture2D" uid="uid://bfameonv3f4bu" path="res://media/png/buttons/regioned/buttons_44.png" id="58_sp04h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gfje5"]
+radius = 432.04166
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bikko"]
+radius = 465.0871
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oxald"]
+radius = 459.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_18w41"]
+radius = 471.00955
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_o1mo0"]
+radius = 535.0084
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0k5cs"]
+radius = 62.072536
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iaqgq"]
+radius = 65.03076
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qks6h"]
+radius = 69.00725
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5tixl"]
+radius = 60.00833
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lqxtl"]
+radius = 70.064255
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yf4te"]
+radius = 65.27634
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y4amj"]
+radius = 65.76473
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sf716"]
+radius = 64.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uts4x"]
+radius = 61.073727
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_be360"]
+radius = 66.189125
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_o8dti"]
+radius = 60.074955
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nalxv"]
+radius = 66.37017
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ta7vq"]
+radius = 67.18631
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_krqg8"]
+radius = 64.00781
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wxmpt"]
+radius = 64.070274
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_saywi"]
+radius = 57.07889
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bvs4t"]
+radius = 67.36468
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d477p"]
+radius = 67.36468
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2wtp3"]
+radius = 66.068146
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rhipk"]
+radius = 65.03076
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_88lpa"]
+radius = 65.06919
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5osju"]
+radius = 66.068146
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_edh72"]
+radius = 62.008064
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_57jt5"]
+radius = 63.126858
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vbuyy"]
+radius = 63.007935
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u2iga"]
+radius = 66.189125
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ox5ol"]
+radius = 67.18631
+
+[node name="AllButtons" type="Node2D" unique_id=289934355]
+script = ExtResource("1_bikko")
+
+[node name="option0" type="StaticBody2D" parent="." unique_id=1830814098]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option0" unique_id=1170021474]
+position = Vector2(11, 9)
+texture = ExtResource("2_oxald")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option0" unique_id=2136988744]
+shape = SubResource("CircleShape2D_gfje5")
+
+[node name="option46" type="StaticBody2D" parent="." unique_id=45875215]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option46" unique_id=1651750709]
+texture = ExtResource("3_18w41")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option46" unique_id=1033320926]
+shape = SubResource("CircleShape2D_bikko")
+
+[node name="option47" type="StaticBody2D" parent="." unique_id=1651474954]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option47" unique_id=734304741]
+position = Vector2(11, -7)
+texture = ExtResource("4_o1mo0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option47" unique_id=1075513105]
+shape = SubResource("CircleShape2D_gfje5")
+
+[node name="option48" type="StaticBody2D" parent="." unique_id=1945206302]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option48" unique_id=1264189859]
+position = Vector2(2, 10)
+texture = ExtResource("5_0k5cs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option48" unique_id=17214159]
+shape = SubResource("CircleShape2D_gfje5")
+
+[node name="option49" type="StaticBody2D" parent="." unique_id=932065485]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option49" unique_id=728049079]
+position = Vector2(5, -7)
+texture = ExtResource("6_iaqgq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option49" unique_id=1551874214]
+shape = SubResource("CircleShape2D_gfje5")
+
+[node name="option50" type="StaticBody2D" parent="." unique_id=1844996971]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option50" unique_id=665850633]
+texture = ExtResource("7_qks6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option50" unique_id=1501182802]
+shape = SubResource("CircleShape2D_oxald")
+
+[node name="option51" type="StaticBody2D" parent="." unique_id=691519781]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option51" unique_id=976984626]
+position = Vector2(0, 9)
+texture = ExtResource("8_5tixl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option51" unique_id=417224800]
+shape = SubResource("CircleShape2D_18w41")
+
+[node name="option52" type="StaticBody2D" parent="." unique_id=1595045445]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option52" unique_id=1810899927]
+position = Vector2(-14, 11)
+texture = ExtResource("9_lqxtl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option52" unique_id=1194368737]
+shape = SubResource("CircleShape2D_gfje5")
+
+[node name="option53" type="StaticBody2D" parent="." unique_id=80255768]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option53" unique_id=385471573]
+texture = ExtResource("10_yf4te")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option53" unique_id=560708470]
+polygon = PackedVector2Array(-18, 195, 9, 201, 28, 209, 66, 212, 105, 196, 124, 175, 154, 143, 172, 93, 181, 54, 182, 25, 182, -6, 178, -29, 175, -55, 198, -69, 213, -77, 224, -90, 220, -110, 205, -133, 190, -148, 167, -164, 146, -175, 120, -182, 88, -185, 54, -184, 26, -176, 7, -170, -2, -184, -9, -209, -36, -208, -52, -200, -60, -192, -54, -179, -39, -167, -29, -152, -27, -140, -29, -130, -44, -126, -71, -136, -110, -139, -143, -131, -172, -108, -194, -77, -207, -43, -215, 1, -212, 55, -203, 97, -181, 143, -154, 178, -116, 208, -83, 217, -59, 217, -36, 206)
+
+[node name="option54" type="StaticBody2D" parent="." unique_id=117937883]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option54" unique_id=1524665611]
+texture = ExtResource("11_y4amj")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option54" unique_id=771969020]
+polygon = PackedVector2Array(-189, -131, -159, -143, -63, -124, 41, -191, 60, -196, 81, -177, 99, -128, 112, -70, 172, -28, 200, 4, 206, 15, 187, 41, 159, 55, 105, 82, 90, 131, 78, 166, 69, 197, 55, 211, 34, 208, -16, 185, -57, 158, -70, 147, -120, 148, -154, 143, -172, 133, -180, 112, -165, 60, -136, 1, -147, -27, -175, -69, -196, -109)
+
+[node name="option55" type="StaticBody2D" parent="." unique_id=844311999]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option55" unique_id=1439077296]
+texture = ExtResource("12_sf716")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option55" unique_id=983942687]
+polygon = PackedVector2Array(-120, -39, -147, -156, -140, -171, -123, -176, -102, -171, -29, -128, 9, -138, 68, -179, 93, -192, 104, -189, 112, -177, 113, -164, 108, -119, 96, -74, 97, -62, 122, -39, 171, -13, 195, 6, 204, 21, 202, 33, 190, 47, 176, 54, 146, 60, 104, 70, 88, 76, 80, 96, 71, 122, 58, 167, 38, 198, 21, 207, 7, 202, -4, 192, -12, 171, -26, 136, -44, 102, -53, 92, -77, 85, -115, 85, -141, 85, -176, 88, -191, 85, -209, 70, -208, 53, -193, 33, -173, 20, -141, -11)
+
+[node name="option56" type="StaticBody2D" parent="." unique_id=67615394]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option56" unique_id=160188772]
+position = Vector2(21, -16)
+texture = ExtResource("13_uts4x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option56" unique_id=2058132581]
+shape = SubResource("CircleShape2D_o1mo0")
+
+[node name="option5" type="StaticBody2D" parent="." unique_id=1660926412]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option5" unique_id=1996800167]
+position = Vector2(0, -9)
+texture = ExtResource("14_be360")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option5" unique_id=1808966211]
+shape = SubResource("CircleShape2D_0k5cs")
+
+[node name="option6" type="StaticBody2D" parent="." unique_id=1115864195]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option6" unique_id=868822357]
+texture = ExtResource("15_o8dti")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option6" unique_id=1301565633]
+polygon = PackedVector2Array(-32, 14, -30, 36, -23, 53, -11, 61, 6, 67, 22, 66, 40, 59, 51, 46, 57, 31, 57, 11, 48, -11, 38, -19, 26, -24, 18, -24, 15, -25, 8, -48, 0, -60, -9, -65, -18, -65, -23, -60, -24, -52, -25, -46, -17, -30, -10, -17, -19, -12, -41, -30, -51, -32, -58, -27, -61, -21, -60, -13, -54, -5, -48, 1, -40, 7)
+
+[node name="option7" type="StaticBody2D" parent="." unique_id=969503687]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option7" unique_id=302168141]
+position = Vector2(-2, -12)
+texture = ExtResource("16_nalxv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option7" unique_id=1182161594]
+shape = SubResource("CircleShape2D_iaqgq")
+
+[node name="option8" type="StaticBody2D" parent="." unique_id=284014780]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option8" unique_id=737109866]
+texture = ExtResource("17_ta7vq")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option8" unique_id=1387307593]
+polygon = PackedVector2Array(-5, -49, -29, -49, -49, -40, -60, -30, -65, -17, -65, 2, -61, 13, -51, 28, -40, 37, -35, 39, -29, 62, -27, 62, -9, 60, -7, 57, -9, 47, -12, 38, 18, 37, 23, 56, 24, 57, 42, 55, 43, 53, 42, 46, 40, 35, 36, 25, 42, 13, 44, 2, 43, -13, 49, -33, 58, -31, 65, -29, 69, -32, 69, -36, 65, -38, 50, -42, 42, -52, 34, -55, 26, -55, 24, -53, 11, -58, 5, -59, -1, -57)
+
+[node name="option9" type="StaticBody2D" parent="." unique_id=656635330]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option9" unique_id=1327482488]
+position = Vector2(14, -8)
+texture = ExtResource("18_krqg8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option9" unique_id=2024106878]
+shape = SubResource("CircleShape2D_qks6h")
+
+[node name="option10" type="StaticBody2D" parent="." unique_id=2075820666]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option10" unique_id=1631686886]
+position = Vector2(3, -1)
+texture = ExtResource("19_wxmpt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option10" unique_id=1860661787]
+shape = SubResource("CircleShape2D_5tixl")
+
+[node name="option11" type="StaticBody2D" parent="." unique_id=301664350]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option11" unique_id=959593111]
+texture = ExtResource("20_saywi")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option11" unique_id=798580548]
+polygon = PackedVector2Array(-20, -37, -7, -57, 6, -66, 21, -68, 35, -63, 47, -53, 56, -40, 60, -30, 60, 19, 57, 34, 51, 44, 45, 53, 35, 58, 27, 61, 7, 60, -16, 54, -32, 48, -47, 39, -59, 23, -67, 9, -64, -13, -56, -26, -41, -35)
+
+[node name="option12" type="StaticBody2D" parent="." unique_id=1366565287]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option12" unique_id=1264572859]
+position = Vector2(-1, 3)
+texture = ExtResource("21_bvs4t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option12" unique_id=438712671]
+shape = SubResource("CircleShape2D_lqxtl")
+
+[node name="option13" type="StaticBody2D" parent="." unique_id=1758692789]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option13" unique_id=561933672]
+texture = ExtResource("22_d477p")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option13" unique_id=1697790067]
+polygon = PackedVector2Array(-41, -46, -9, -60, 9, -58, 28, -51, 45, -36, 53, -17, 52, 6, 38, 41, 21, 51, -21, 58, -46, 48, -62, 29, -69, 11, -67, -13, -57, -32)
+
+[node name="option14" type="StaticBody2D" parent="." unique_id=1357287605]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option14" unique_id=573474892]
+texture = ExtResource("23_2wtp3")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option14" unique_id=1361222750]
+polygon = PackedVector2Array(-15, -56, 5, -62, 21, -57, 27, -44, 28, -33, 42, -19, 47, -5, 42, 9, 31, 15, 29, 33, 17, 47, 2, 49, -11, 42, -29, 49, -44, 44, -52, 33, -51, 21, -68, 8, -72, -11, -65, -25, -56, -32, -54, -49, -45, -58, -30, -61)
+
+[node name="option15" type="StaticBody2D" parent="." unique_id=2108564337]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option15" unique_id=847669463]
+texture = ExtResource("24_rhipk")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option15" unique_id=804675844]
+polygon = PackedVector2Array(-25, -28, -7, -57, 8, -56, 20, -29, 56, -17, 61, -8, 58, 2, 39, 23, 43, 50, 36, 58, 22, 59, 3, 43, -32, 60, -43, 54, -43, 17, -62, -4, -64, -14, -57, -22)
+
+[node name="option16" type="StaticBody2D" parent="." unique_id=686762433]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option16" unique_id=37219569]
+position = Vector2(2, -9)
+texture = ExtResource("25_88lpa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option16" unique_id=256980992]
+shape = SubResource("CircleShape2D_yf4te")
+
+[node name="option17" type="StaticBody2D" parent="." unique_id=1998842840]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option17" unique_id=1774218982]
+position = Vector2(-1, -5)
+texture = ExtResource("26_5osju")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option17" unique_id=2006636662]
+shape = SubResource("CircleShape2D_y4amj")
+
+[node name="option18" type="StaticBody2D" parent="." unique_id=1017596658]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option18" unique_id=422178571]
+position = Vector2(9, 2)
+texture = ExtResource("27_edh72")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option18" unique_id=1665506506]
+shape = SubResource("CircleShape2D_sf716")
+
+[node name="option19" type="StaticBody2D" parent="." unique_id=345452505]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option19" unique_id=1296678102]
+position = Vector2(8, -7)
+texture = ExtResource("28_57jt5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option19" unique_id=258823949]
+shape = SubResource("CircleShape2D_uts4x")
+
+[node name="option20" type="StaticBody2D" parent="." unique_id=1909490189]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option20" unique_id=2136274466]
+texture = ExtResource("29_vbuyy")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option20" unique_id=849043566]
+polygon = PackedVector2Array(-34, -29, -28, -48, -16, -56, -4, -54, 15, -38, 34, -38, 52, -30, 56, -14, 51, 2, 45, 10, 50, 26, 49, 42, 41, 51, 28, 58, 1, 53, -13, 65, -26, 64, -40, 55, -47, 38, -48, 30, -66, 17, -68, -2, -61, -18, -48, -25)
+
+[node name="option21" type="StaticBody2D" parent="." unique_id=1013197630]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option21" unique_id=1937501919]
+position = Vector2(4, -5)
+texture = ExtResource("30_u2iga")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option21" unique_id=1588764720]
+shape = SubResource("CircleShape2D_be360")
+
+[node name="option22" type="StaticBody2D" parent="." unique_id=1415107086]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option22" unique_id=1032609130]
+texture = ExtResource("31_ox5ol")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option22" unique_id=217532508]
+polygon = PackedVector2Array(0, -34, 5, -56, 24, -61, 40, -53, 50, -42, 47, -25, 31, -6, 58, -8, 63, 2, 64, 18, 54, 35, 44, 41, 27, 33, 27, 55, 14, 69, -5, 72, -20, 62, -23, 42, -41, 50, -58, 47, -69, 30, -68, 12, -62, 0, -48, -6, -60, -23, -59, -38, -46, -52, -28, -56, -12, -49)
+
+[node name="option23" type="StaticBody2D" parent="." unique_id=152485695]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option23" unique_id=1686425978]
+texture = ExtResource("32_6np3x")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option23" unique_id=394529758]
+polygon = PackedVector2Array(-26, -32, -16, -53, 2, -63, 21, -64, 40, -53, 48, -36, 52, -18, 52, 12, 47, 37, 37, 58, 28, 65, -2, 64, -40, 55, -55, 45, -73, 25, -78, 8, -74, -11, -63, -26, -46, -30)
+
+[node name="option24" type="StaticBody2D" parent="." unique_id=560417420]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option24" unique_id=1421017546]
+position = Vector2(13, -5)
+texture = ExtResource("33_s6phb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option24" unique_id=1477332684]
+shape = SubResource("CircleShape2D_o8dti")
+
+[node name="option25" type="StaticBody2D" parent="." unique_id=1449599832]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option25" unique_id=906511386]
+position = Vector2(2, -4)
+texture = ExtResource("34_ps4gr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option25" unique_id=326274777]
+shape = SubResource("CircleShape2D_nalxv")
+
+[node name="option26" type="StaticBody2D" parent="." unique_id=492341185]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option26" unique_id=2061845208]
+texture = ExtResource("35_x5jca")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option26" unique_id=1876130880]
+polygon = PackedVector2Array(-42, -27, -42, -38, -32, -52, -17, -57, -2, -55, 8, -43, 28, -42, 45, -33, 50, -20, 51, -6, 39, 10, 45, 24, 46, 42, 40, 54, 25, 60, 11, 58, 1, 53, -7, 59, -23, 68, -33, 67, -46, 53, -47, 34, -71, 11, -76, -8, -69, -17, -57, -24)
+
+[node name="option27" type="StaticBody2D" parent="." unique_id=677749756]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option27" unique_id=1964896971]
+position = Vector2(17, -3)
+texture = ExtResource("36_eivje")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option27" unique_id=1924995539]
+shape = SubResource("CircleShape2D_ta7vq")
+
+[node name="option28" type="StaticBody2D" parent="." unique_id=1396351251]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option28" unique_id=1562771193]
+texture = ExtResource("37_4prdi")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option28" unique_id=1178871919]
+polygon = PackedVector2Array(-15, -40, -1, -59, 11, -62, 25, -56, 33, -41, 58, -40, 73, -25, 75, -9, 66, 7, 53, 17, 43, 33, 31, 45, 10, 48, 6, 47, -6, 58, -26, 63, -44, 51, -70, 50, -85, 36, -82, 10, -67, -4, -60, -28, -44, -38)
+
+[node name="option29" type="StaticBody2D" parent="." unique_id=202008660]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option29" unique_id=553364038]
+position = Vector2(10, -4)
+texture = ExtResource("38_6xhxa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option29" unique_id=1748894621]
+shape = SubResource("CircleShape2D_krqg8")
+
+[node name="option30" type="StaticBody2D" parent="." unique_id=435153059]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option30" unique_id=198406521]
+position = Vector2(0, -12)
+texture = ExtResource("39_llx3o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option30" unique_id=353186924]
+shape = SubResource("CircleShape2D_wxmpt")
+
+[node name="option31" type="StaticBody2D" parent="." unique_id=1573835516]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option31" unique_id=985643682]
+position = Vector2(4, -8)
+texture = ExtResource("40_p1f22")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option31" unique_id=53401122]
+shape = SubResource("CircleShape2D_saywi")
+
+[node name="option32" type="StaticBody2D" parent="." unique_id=356152153]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option32" unique_id=1133376519]
+position = Vector2(10, -10)
+texture = ExtResource("41_u04i5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option32" unique_id=98898022]
+shape = SubResource("CircleShape2D_bvs4t")
+
+[node name="option33" type="StaticBody2D" parent="." unique_id=1767357114]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option33" unique_id=116170060]
+texture = ExtResource("42_klhb4")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option33" unique_id=675050942]
+polygon = PackedVector2Array(-10, -34, 6, -56, 29, -62, 45, -60, 59, -49, 64, -37, 62, -24, 43, 6, 54, 23, 54, 34, 49, 48, 34, 54, 9, 49, -5, 65, -19, 69, -37, 64, -46, 48, -47, 25, -67, 14, -81, -5, -80, -24, -66, -40, -43, -42, -24, -38)
+
+[node name="option34" type="StaticBody2D" parent="." unique_id=1971798758]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option34" unique_id=1957727215]
+position = Vector2(5, 5)
+texture = ExtResource("43_64s4e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option34" unique_id=1147073181]
+shape = SubResource("CircleShape2D_d477p")
+
+[node name="option35" type="StaticBody2D" parent="." unique_id=283699394]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option35" unique_id=199639282]
+position = Vector2(3, -11)
+texture = ExtResource("44_ht5cx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option35" unique_id=710776661]
+shape = SubResource("CircleShape2D_2wtp3")
+
+[node name="option36" type="StaticBody2D" parent="." unique_id=1139575455]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option36" unique_id=1301386279]
+position = Vector2(6, -9)
+texture = ExtResource("45_lbn1y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option36" unique_id=250973170]
+shape = SubResource("CircleShape2D_rhipk")
+
+[node name="option37" type="StaticBody2D" parent="." unique_id=1147573102]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option37" unique_id=1585325633]
+position = Vector2(1, -12)
+texture = ExtResource("46_lg5n8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option37" unique_id=58717529]
+shape = SubResource("CircleShape2D_88lpa")
+
+[node name="option38" type="StaticBody2D" parent="." unique_id=1022769418]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option38" unique_id=1053777938]
+position = Vector2(8, -6)
+texture = ExtResource("47_k7or2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option38" unique_id=988486908]
+shape = SubResource("CircleShape2D_5osju")
+
+[node name="option39" type="StaticBody2D" parent="." unique_id=483907630]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option39" unique_id=621679241]
+position = Vector2(3, -10)
+texture = ExtResource("48_l1r4g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option39" unique_id=1565399850]
+shape = SubResource("CircleShape2D_edh72")
+
+[node name="option40" type="StaticBody2D" parent="." unique_id=464896662]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option40" unique_id=80452415]
+texture = ExtResource("49_k2sku")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option40" unique_id=1040922800]
+polygon = PackedVector2Array(-5, -40, 14, -46, 35, -44, 46, -31, 47, 3, 59, 17, 62, 31, 58, 41, 46, 50, 26, 53, 18, 68, 8, 75, -5, 75, -22, 67, -34, 51, -47, 50, -63, 40, -67, 27, -63, 9, -55, -3, -52, -29, -42, -43, -28, -48)
+
+[node name="option41" type="StaticBody2D" parent="." unique_id=1808555153]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option41" unique_id=2128916985]
+texture = ExtResource("50_bqm48")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option41" unique_id=1901641849]
+polygon = PackedVector2Array(-8, -42, 10, -54, 30, -51, 41, -39, 43, -18, 59, -4, 64, 17, 58, 29, 41, 41, 27, 63, 13, 70, 0, 70, -14, 61, -19, 53, -41, 54, -55, 47, -60, 37, -62, 20, -50, -2, -51, -27, -41, -39, -23, -45)
+
+[node name="option42" type="StaticBody2D" parent="." unique_id=1857846809]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option42" unique_id=607199370]
+texture = ExtResource("51_p4ytg")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option42" unique_id=220194416]
+polygon = PackedVector2Array(-65, -3, -58, -26, -44, -39, -24, -47, -6, -52, 18, -52, 33, -48, 46, -41, 55, -31, 59, -21, 60, -8, 59, 6, 51, 24, 42, 35, 32, 44, 23, 51, 9, 59, -7, 59, -15, 58, -27, 55, -32, 54, -40, 61, -47, 59, -50, 57, -53, 49, -54, 43, -56, 35, -61, 37, -65, 39, -72, 39, -77, 38, -81, 35, -82, 30, -77, 31, -73, 32, -65, 33, -62, 30, -68, 23, -74, 16, -76, 13, -77, 5, -71, -2)
+
+[node name="option43" type="StaticBody2D" parent="." unique_id=1647797580]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option43" unique_id=449390640]
+texture = ExtResource("52_c324x")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option43" unique_id=740286382]
+polygon = PackedVector2Array(-38, -38, -21, -57, -7, -62, 3, -60, 8, -48, 11, -20, 43, -9, 50, 0, 44, 14, 28, 22, 14, 24, 9, 61, 3, 67, -7, 66, -19, 52, -27, 37, -38, 39, -51, 45, -64, 47, -74, 44, -78, 37, -74, 26, -64, 10, -61, 5, -77, -15, -82, -27, -79, -33, -67, -41, -55, -42)
+
+[node name="option44" type="StaticBody2D" parent="." unique_id=1046296477]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option44" unique_id=1845701763]
+position = Vector2(11, -12)
+texture = ExtResource("53_siqom")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option44" unique_id=798858700]
+shape = SubResource("CircleShape2D_57jt5")
+
+[node name="option45" type="StaticBody2D" parent="." unique_id=565253523]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option45" unique_id=105285775]
+texture = ExtResource("54_gwnxs")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option45" unique_id=1823365329]
+polygon = PackedVector2Array(-6, -16, 26, -44, 44, -51, 58, -47, 59, -35, 58, -18, 48, 0, 39, 9, 53, 33, 50, 44, 48, 52, 34, 61, 25, 60, 13, 57, -6, 33, -15, 44, -25, 54, -35, 64, -49, 64, -59, 60, -66, 51, -68, 38, -63, 25, -56, 15, -54, 10, -62, 3, -68, -9, -72, -19, -72, -32, -67, -46, -57, -50, -48, -48, -33, -40, -20, -28)
+
+[node name="option1" type="StaticBody2D" parent="." unique_id=100642463]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option1" unique_id=836250886]
+position = Vector2(4, -13)
+texture = ExtResource("55_ox2rt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option1" unique_id=453813106]
+shape = SubResource("CircleShape2D_vbuyy")
+
+[node name="option2" type="StaticBody2D" parent="." unique_id=932110945]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option2" unique_id=123666625]
+texture = ExtResource("56_ou42w")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="option2" unique_id=1727889183]
+polygon = PackedVector2Array(-12, -35, 19, -55, 28, -53, 35, -44, 31, -14, 53, 8, 54, 15, 51, 23, 40, 30, 24, 32, 12, 51, 0, 66, -10, 69, -17, 64, -25, 42, -56, 36, -68, 33, -71, 26, -70, 16, -46, -9, -54, -30, -52, -44, -44, -49, -29, -48)
+
+[node name="option3" type="StaticBody2D" parent="." unique_id=1614189997]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option3" unique_id=671241643]
+position = Vector2(6, -10)
+texture = ExtResource("57_0e74d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option3" unique_id=2117685607]
+shape = SubResource("CircleShape2D_u2iga")
+
+[node name="option4" type="StaticBody2D" parent="." unique_id=1279842135]
+visible = false
+
+[node name="Sprite2D" type="Sprite2D" parent="option4" unique_id=1449965057]
+position = Vector2(17, -13)
+texture = ExtResource("58_sp04h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="option4" unique_id=1852773395]
+shape = SubResource("CircleShape2D_ox5ol")
