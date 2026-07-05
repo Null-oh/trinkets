@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://coiu0bsp4j55b"]
+
+[ext_resource type="Texture2D" uid="uid://c01layj16oty4" path="res://media/png/buttons/regioned/buttons_33.png" id="1_nd6ji"]
+[ext_resource type="Script" uid="uid://dfin1ubjpaek5" path="res://objects/test_trinket_2.gd" id="1_uxcvy"]
+[ext_resource type="Script" uid="uid://cg2qosg6cnee6" path="res://composition/movements/MovementComponent.gd" id="2_uxcvy"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j3yc3"]
+radius = 64.00781
+
+[node name="TestTrinket" type="Node2D" unique_id=1583143826]
+script = ExtResource("1_uxcvy")
+
+[node name="body" type="RigidBody2D" parent="." unique_id=772453456]
+
+[node name="Sprite2D" type="Sprite2D" parent="body" unique_id=308172668]
+texture = ExtResource("1_nd6ji")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="body" unique_id=1241626894]
+position = Vector2(-9, 5)
+shape = SubResource("CircleShape2D_j3yc3")
+
+[node name="MovementComponent" type="Node" parent="." unique_id=945755416]
+script = ExtResource("2_uxcvy")
+type = "sag"
+metadata/_custom_type_script = "uid://cg2qosg6cnee6"

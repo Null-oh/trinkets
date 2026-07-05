@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cop4r0oue77bo"]
+
+[ext_resource type="Script" uid="uid://rqt4cakwr15t" path="res://objects/test_earring.gd" id="1_kbgwb"]
+[ext_resource type="Texture2D" uid="uid://bwd50gfh7oivi" path="res://media/png/earrings/earrings1-2/part_00.png" id="1_r6md6"]
+[ext_resource type="Texture2D" uid="uid://c6cfjx41gvi07" path="res://media/png/earrings/earrings1-2/part_01.png" id="2_kbgwb"]
+[ext_resource type="Texture2D" uid="uid://be5037241m2uj" path="res://media/png/earrings/earrings1-2/part_02.png" id="3_wlcve"]
+[ext_resource type="Texture2D" uid="uid://pupkrdgfbev5" path="res://media/png/earrings/earrings1-2/part_03.png" id="4_fv0n7"]
+[ext_resource type="Texture2D" uid="uid://bs2kjjhahs4pl" path="res://media/png/earrings/earrings1-2/part_04.png" id="5_whj12"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_prlbb"]
+
+[node name="TestEarring" type="Node2D" unique_id=685963929]
+script = ExtResource("1_kbgwb")
+
+[node name="nail" type="StaticBody2D" parent="." unique_id=186019021]
+
+[node name="Sprite2D" type="Sprite2D" parent="nail" unique_id=171636243]
+texture = ExtResource("1_r6md6")
+
+[node name="part1" type="RigidBody2D" parent="." unique_id=1575371135]
+position = Vector2(1, 53)
+
+[node name="Sprite2D" type="Sprite2D" parent="part1" unique_id=1952723942]
+texture = ExtResource("2_kbgwb")
+
+[node name="part2" type="RigidBody2D" parent="." unique_id=1343116229]
+position = Vector2(26, 112)
+
+[node name="Sprite2D2" type="Sprite2D" parent="part2" unique_id=1503848921]
+texture = ExtResource("3_wlcve")
+
+[node name="part3" type="RigidBody2D" parent="." unique_id=1297012930]
+position = Vector2(3, 201)
+
+[node name="Sprite2D3" type="Sprite2D" parent="part3" unique_id=1713771314]
+texture = ExtResource("4_fv0n7")
+
+[node name="part4" type="RigidBody2D" parent="." unique_id=1785364209]
+position = Vector2(14, 304)
+
+[node name="Sprite2D4" type="Sprite2D" parent="part4" unique_id=1957959886]
+texture = ExtResource("5_whj12")
+
+[node name="grip" type="Area2D" parent="part4" unique_id=2034601780]
+position = Vector2(-13, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="part4/grip" unique_id=429640639]
+shape = SubResource("CircleShape2D_prlbb")
+debug_color = Color(0.7673836, 0.16485575, 1, 0.41960785)
+
+[node name="grip" type="RigidBody2D" parent="part4/grip" unique_id=1090581908]
+
+[node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=484237201]
+position = Vector2(0, 39)
+node_a = NodePath("../nail")
+node_b = NodePath("../part1")
+
+[node name="PinJoint2D2" type="PinJoint2D" parent="." unique_id=1485701361]
+position = Vector2(-1, 75)
+node_a = NodePath("../part1")
+node_b = NodePath("../part2")
+
+[node name="PinJoint2D3" type="PinJoint2D" parent="." unique_id=1899259504]
+position = Vector2(-1, 160)
+node_a = NodePath("../part2")
+node_b = NodePath("../part3")
+
+[node name="PinJoint2D4" type="PinJoint2D" parent="." unique_id=1900406745]
+position = Vector2(-1, 239)
+node_a = NodePath("../part3")
+node_b = NodePath("../part4")
+
+[connection signal="body_entered" from="part4/grip" to="." method="_on_grip_body_entered"]
+[connection signal="body_exited" from="part4/grip" to="." method="_on_grip_body_exited"]

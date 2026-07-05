@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b8uhkgqw2xjmp"]
+
+[ext_resource type="Script" uid="uid://dfin1ubjpaek5" path="res://objects/test_trinket_2.gd" id="1_46qic"]
+[ext_resource type="Texture2D" uid="uid://do6uy1n8kn7oh" path="res://media/png/keys/Tumblr_l_190299213269644.png" id="2_46qic"]
+[ext_resource type="Script" uid="uid://cg2qosg6cnee6" path="res://composition/movements/MovementComponent.gd" id="2_jgkul"]
+
+[node name="TestTrinket2" type="Node2D" unique_id=628397270]
+script = ExtResource("1_46qic")
+
+[node name="body" type="RigidBody2D" parent="." unique_id=1511569862]
+mass = 50.0
+
+[node name="Sprite2D" type="Sprite2D" parent="body" unique_id=839815536]
+texture_filter = 1
+rotation = -1.0003471
+texture = ExtResource("2_46qic")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="body" unique_id=396942854]
+polygon = PackedVector2Array(-50, -45, -65, -54, -103, -95, -143, -122, -176, -136, -214, -132, -244, -119, -261, -101, -270, -84, -276, -61, -282, -51, -294, -45, -315, -24, -328, -4, -328, 6, -321, 23, -307, 39, -283, 55, -278, 59, -274, 78, -266, 101, -252, 116, -225, 135, -203, 138, -168, 137, -142, 127, -122, 115, -97, 93, -64, 57, -52, 47, -33, 43, -10, 31, 7, 28, 32, 27, 60, 25, 81, 26, 86, 31, 90, 39, 96, 43, 103, 41, 115, 30, 132, 31, 166, 31, 175, 32, 179, 43, 178, 61, 167, 69, 152, 70, 152, 99, 153, 123, 157, 133, 164, 135, 214, 135, 264, 134, 278, 129, 280, 124, 282, 96, 280, 73, 275, 67, 263, 67, 279, 28, 290, 36, 303, 32, 319, 12, 326, -7, 324, -17, 309, -29, 298, -36, 288, -35, 282, -32, 124, -29, 111, -36, 98, -39, 87, -35, 85, -31, 74, -27, 19, -25, -16, -31)
+
+[node name="MovementComponent" type="Node" parent="." unique_id=306040491]
+script = ExtResource("2_jgkul")
+type = "pivot"
+metadata/_custom_type_script = "uid://cg2qosg6cnee6"

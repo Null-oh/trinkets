@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://d3rn7s6wa4d4e"]
+
+[ext_resource type="Texture2D" uid="uid://kjhpnacydu77" path="res://media/png/buttons/regioned/buttons_04.png" id="1_iyx0m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j3yc3"]
+radius = 62.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_35wq6"]
+
+[node name="Node2D" type="Node2D" unique_id=119453288]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1284825011]
+position = Vector2(11, -10)
+lock_rotation = true
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=762012053]
+texture = ExtResource("1_iyx0m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1484341876]
+position = Vector2(-14, 9)
+shape = SubResource("CircleShape2D_j3yc3")
+
+[node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=1943888718]
+node_a = NodePath("../StaticBody2D")
+node_b = NodePath("../RigidBody2D")
+bias = 0.9
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=245446375]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=360183236]
+shape = SubResource("CircleShape2D_35wq6")
