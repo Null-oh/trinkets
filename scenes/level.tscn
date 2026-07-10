@@ -13,11 +13,15 @@ radius = 20.09975
 
 [node name="Level" type="Node2D" unique_id=1750071193]
 
+[node name="InputComponent" type="Node" parent="." unique_id=1083351237]
+script = ExtResource("4_mx8sn")
+metadata/_custom_type_script = "uid://wd26msrv2dpy"
+
 [node name="bg" type="Sprite2D" parent="." unique_id=780441787]
 texture = ExtResource("1_2q6dc")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=39939239]
-zoom = Vector2(0.6, 0.6)
+zoom = Vector2(0.605, 0.605)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1559274304 groups=["trinkets"]]
 
@@ -32,8 +36,16 @@ position = Vector2(-17, 73)
 disable_collision = false
 softness = 1.0
 
+[node name="TestEarring2" parent="." unique_id=1184016313 instance=ExtResource("3_w8frs")]
+position = Vector2(424, 54)
+
+[node name="PinJoint2D" parent="TestEarring2" index="5" unique_id=484237201]
+disable_collision = false
+softness = 1.0
+
 [node name="test_player" type="RigidBody2D" parent="." unique_id=363440246 groups=["player"]]
 position = Vector2(-415, 489)
+lock_rotation = true
 
 [node name="ColorRect" type="ColorRect" parent="test_player" unique_id=557590589]
 anchors_preset = 8
@@ -55,10 +67,6 @@ shape = SubResource("CircleShape2D_mx8sn")
 [node name="floor_ray" type="RayCast2D" parent="test_player" unique_id=1440863636]
 target_position = Vector2(0, 26)
 
-[node name="InputComponent" type="Node" parent="test_player" unique_id=1083351237]
-script = ExtResource("4_mx8sn")
-metadata/_custom_type_script = "uid://wd26msrv2dpy"
-
 [node name="AnimationComponent" type="Node" parent="test_player" unique_id=1660643112 node_paths=PackedStringArray("parent", "colour")]
 script = ExtResource("4_ppgk2")
 parent = NodePath("..")
@@ -66,3 +74,4 @@ colour = NodePath("../ColorRect")
 metadata/_custom_type_script = "uid://b3m0wy6g2xx0t"
 
 [editable path="TestEarring"]
+[editable path="TestEarring2"]

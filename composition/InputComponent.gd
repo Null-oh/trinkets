@@ -1,57 +1,83 @@
 class_name InputComponent extends Node
 
-var parent
+var subject
 var floor_ray
-
-@export var SPEED = 300.0
-@export var JUMP_VELOCITY = -1200.0
-
 var is_on_floor : bool = false
 
-signal jump_off_swing
-
 func _ready() -> void:
-	parent = get_parent()
-	floor_ray = parent.get_node("floor_ray")
-	parent.lock_rotation = true
+	subject = get_tree().get_first_node_in_group("player")
+	floor_ray = subject.get_node("floor_ray")
+	Global.player_state_changed.connect(switch_subject)
+	Global.player_state = Global.PlayerState.IDLE
+
+func switch_subject(new_state: Global.PlayerState, player_ref: RigidBody2D = null) -> void:
+	if new_state == Global.PlayerState.SWING:
+		if Global.swing_handle_ref != null:
+			subject = Global.swing_handle_ref
+		else:
+			print("ERROR: swing_handle_ref is null!")
+	else:
+		if player_ref != null:
+			subject = player_ref
+		else:
+			subject = get_tree().get_first_node_in_group("player")
+		floor_ray = subject.get_node("floor_ray")
 
 func _physics_process(delta: float) -> void:
-	if parent is not RigidBody2D:
-		print("not rigid body")
+	
+	if subject == null:
+		print("no subject")
 		return
 	
-	if floor_ray is not RayCast2D:
-		print("not ray")
-		return
-	
-	is_on_floor = floor_ray.is_colliding()
-	
-	if !is_on_floor:
+	if subject.is_in_group("handle"):
 		if Global.player_state != Global.PlayerState.SWING:
-			parent.linear_velocity += parent.get_gravity() * delta
-		#Global.player_state = Global.PlayerState.JUMP
-	
-	if Input.is_action_just_pressed("ui_accept"):
-		if is_on_floor:
-			parent.linear_velocity.y = JUMP_VELOCITY
-			Global.player_state = Global.PlayerState.JUMP
-		elif Global.player_state == Global.PlayerState.SWING:
-			parent.linear_velocity.y = JUMP_VELOCITY
-			Global.player_state = Global.PlayerState.JUMP
-			jump_off_swing.emit()
-			print("jump_off_swing emitted")
-	
-	var direction := Input.get_axis("ui_left", "ui_right")
-	
-	if direction:
-		parent.linear_velocity.x = direction * SPEED
-	else:
-		parent.linear_velocity.x = move_toward(parent.linear_velocity.x, 0, SPEED)
-	
-	if is_on_floor:
-		if parent.linear_velocity == Vector2.ZERO:
-			Global.player_state = Global.PlayerState.IDLE
+			Global.player_state = Global.PlayerState.SWING
+		
+		var direction := Input.get_axis("ui_left", "ui_right")
+		
+		if direction:
+				subject.apply_central_force(Vector2(direction * Global.SPEED, 0))
 		else:
-			Global.player_state = Global.PlayerState.RUN
+			pass
+		
+	elif subject.is_in_group("player"):
+		
+		if !floor_ray or floor_ray is not RayCast2D:
+			print("not ray")
+			return
+		
+		if Global.player_state == Global.PlayerState.SWING:
+			return
+		
+		is_on_floor = floor_ray.is_colliding()
+		
+		if is_on_floor:
+			
+			if subject.linear_velocity.y > 0:
+				subject.linear_velocity.y = 0
+			
+			if subject.linear_velocity == Vector2.ZERO:
+				Global.player_state = Global.PlayerState.IDLE
+			else:
+				Global.player_state = Global.PlayerState.RUN
+		
+		else:
+			subject.linear_velocity += subject.get_gravity() * delta
+			Global.player_state = Global.PlayerState.JUMP
+		
+		if Input.is_action_just_pressed("ui_accept") and is_on_floor:
+			subject.linear_velocity.y = Global.JUMP_VELOCITY
+			
+			if Global.player_state != Global.PlayerState.SWING:
+				Global.player_state = Global.PlayerState.JUMP
+		
+		var direction := Input.get_axis("ui_left", "ui_right")
+		
+		if direction:
+			subject.linear_velocity.x = direction * Global.SPEED
+		else:
+			if is_on_floor:
+				subject.linear_velocity.x = move_toward(subject.linear_velocity.x, 0, Global.SPEED)
+	
 	else:
-		Global.player_state = Global.PlayerState.JUMP
+		print("smth wrong with the subject")

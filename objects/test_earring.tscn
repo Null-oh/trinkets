@@ -7,36 +7,65 @@
 [ext_resource type="Texture2D" uid="uid://pupkrdgfbev5" path="res://media/png/earrings/earrings1-2/part_03.png" id="4_fv0n7"]
 [ext_resource type="Texture2D" uid="uid://bs2kjjhahs4pl" path="res://media/png/earrings/earrings1-2/part_04.png" id="5_whj12"]
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_j3yc3"]
+radius = 5.0
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_prlbb"]
+radius = 21.023796
 
 [node name="TestEarring" type="Node2D" unique_id=685963929]
 script = ExtResource("1_kbgwb")
 
 [node name="nail" type="StaticBody2D" parent="." unique_id=186019021]
+collision_layer = 2
+collision_mask = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="nail" unique_id=171636243]
 texture = ExtResource("1_r6md6")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="nail" unique_id=1208532538]
+shape = SubResource("CircleShape2D_j3yc3")
+
 [node name="part1" type="RigidBody2D" parent="." unique_id=1575371135]
 position = Vector2(1, 53)
+collision_layer = 2
+collision_mask = 0
 
 [node name="Sprite2D" type="Sprite2D" parent="part1" unique_id=1952723942]
 texture = ExtResource("2_kbgwb")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="part1" unique_id=72682005]
+position = Vector2(-1, 1)
+shape = SubResource("CircleShape2D_j3yc3")
+
 [node name="part2" type="RigidBody2D" parent="." unique_id=1343116229]
 position = Vector2(26, 112)
+collision_layer = 2
+collision_mask = 0
 
 [node name="Sprite2D2" type="Sprite2D" parent="part2" unique_id=1503848921]
 texture = ExtResource("3_wlcve")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="part2" unique_id=1543762421]
+position = Vector2(-26, 0)
+shape = SubResource("CircleShape2D_j3yc3")
+
 [node name="part3" type="RigidBody2D" parent="." unique_id=1297012930]
 position = Vector2(3, 201)
+collision_layer = 2
+collision_mask = 0
 
 [node name="Sprite2D3" type="Sprite2D" parent="part3" unique_id=1713771314]
 texture = ExtResource("4_fv0n7")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="part3" unique_id=319607523]
+position = Vector2(6, 0)
+shape = SubResource("CircleShape2D_j3yc3")
+
 [node name="part4" type="RigidBody2D" parent="." unique_id=1785364209]
 position = Vector2(14, 304)
+collision_layer = 2
+collision_mask = 0
 
 [node name="Sprite2D4" type="Sprite2D" parent="part4" unique_id=1957959886]
 texture = ExtResource("5_whj12")
@@ -48,7 +77,9 @@ position = Vector2(-13, -10)
 shape = SubResource("CircleShape2D_prlbb")
 debug_color = Color(0.7673836, 0.16485575, 1, 0.41960785)
 
-[node name="grip" type="RigidBody2D" parent="part4/grip" unique_id=1090581908]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="part4" unique_id=697737100]
+position = Vector2(-13, -10)
+shape = SubResource("CircleShape2D_j3yc3")
 
 [node name="PinJoint2D" type="PinJoint2D" parent="." unique_id=484237201]
 position = Vector2(0, 39)

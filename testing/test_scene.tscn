@@ -1,0 +1,317 @@
+[gd_scene format=3 uid="uid://qmtu0c8pnoli"]
+
+[ext_resource type="Script" uid="uid://h6qvhk32v23g" path="res://testing/test_scene.gd" id="1_qd2h8"]
+[ext_resource type="PackedScene" uid="uid://cv5dwwd8xkwdn" path="res://testing/test_input.tscn" id="2_xraay"]
+[ext_resource type="Script" uid="uid://olhfbv0p5mfw" path="res://testing/test_swing.gd" id="3_xraay"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j3yc3"]
+size = Vector2(1186, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35wq6"]
+size = Vector2(40, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p6cox"]
+size = Vector2(40, 40)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j3yc3"]
+
+[node name="TestScene" type="Node2D" unique_id=1446782422]
+script = ExtResource("1_qd2h8")
+
+[node name="test_input" parent="." unique_id=1880697178 groups=["input"] instance=ExtResource("2_xraay")]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=693348228]
+position = Vector2(-12, 647)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1313632632]
+position = Vector2(583, 0)
+shape = SubResource("RectangleShape2D_j3yc3")
+
+[node name="test_swing" type="Node2D" parent="." unique_id=2053722515]
+position = Vector2(838, 270)
+script = ExtResource("3_xraay")
+
+[node name="test_body" type="StaticBody2D" parent="test_swing" unique_id=1379344916]
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing/test_body" unique_id=670924563]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8833333, 1, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing/test_body" unique_id=42727765]
+shape = SubResource("RectangleShape2D_35wq6")
+
+[node name="test_body2" type="RigidBody2D" parent="test_swing" unique_id=431049042]
+position = Vector2(0, 61)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing/test_body2" unique_id=169125918]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing/test_body2" unique_id=882187254]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="test_body3" type="RigidBody2D" parent="test_swing" unique_id=1861031099]
+position = Vector2(1, 131)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing/test_body3" unique_id=2016083462]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6833334, 0, 1, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing/test_body3" unique_id=303876184]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="handle" type="RigidBody2D" parent="test_swing" unique_id=1739706533]
+position = Vector2(1, 203)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing/handle" unique_id=74918385]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 1, 0.98333335, 1)
+
+[node name="grip_area" type="Area2D" parent="test_swing/handle" unique_id=1229093535]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing/handle/grip_area" unique_id=773017852]
+shape = SubResource("CircleShape2D_j3yc3")
+debug_color = Color(0.99340683, 0, 0.24484456, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing/handle" unique_id=1003150303]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="PinJoint2D" type="PinJoint2D" parent="test_swing" unique_id=1297476757]
+position = Vector2(2, 31)
+node_a = NodePath("../test_body")
+node_b = NodePath("../test_body2")
+
+[node name="PinJoint2D2" type="PinJoint2D" parent="test_swing" unique_id=1698303345]
+position = Vector2(-1, 94)
+node_a = NodePath("../test_body2")
+node_b = NodePath("../test_body3")
+
+[node name="PinJoint2D3" type="PinJoint2D" parent="test_swing" unique_id=1736261076]
+position = Vector2(0, 166)
+node_a = NodePath("../test_body3")
+node_b = NodePath("../handle")
+
+[node name="test_swing2" type="Node2D" parent="." unique_id=728705551]
+position = Vector2(471, 276)
+script = ExtResource("3_xraay")
+
+[node name="test_body" type="StaticBody2D" parent="test_swing2" unique_id=563003443]
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing2/test_body" unique_id=1764819823]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8833333, 1, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing2/test_body" unique_id=1828905818]
+shape = SubResource("RectangleShape2D_35wq6")
+
+[node name="test_body2" type="RigidBody2D" parent="test_swing2" unique_id=701329475]
+position = Vector2(0, 61)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing2/test_body2" unique_id=1832628270]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing2/test_body2" unique_id=1055475360]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="test_body3" type="RigidBody2D" parent="test_swing2" unique_id=1850478271]
+position = Vector2(1, 131)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing2/test_body3" unique_id=1193663226]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.6833334, 0, 1, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing2/test_body3" unique_id=2061385956]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="handle" type="RigidBody2D" parent="test_swing2" unique_id=884324691]
+position = Vector2(1, 203)
+collision_layer = 2
+collision_mask = 0
+
+[node name="ColorRect" type="ColorRect" parent="test_swing2/handle" unique_id=452704418]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 1, 0.98333335, 1)
+
+[node name="grip_area" type="Area2D" parent="test_swing2/handle" unique_id=1792844040]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing2/handle/grip_area" unique_id=1909005776]
+shape = SubResource("CircleShape2D_j3yc3")
+debug_color = Color(0.99340683, 0, 0.24484456, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_swing2/handle" unique_id=78952599]
+shape = SubResource("RectangleShape2D_p6cox")
+
+[node name="PinJoint2D" type="PinJoint2D" parent="test_swing2" unique_id=537547788]
+position = Vector2(2, 31)
+node_a = NodePath("../test_body")
+node_b = NodePath("../test_body2")
+
+[node name="PinJoint2D2" type="PinJoint2D" parent="test_swing2" unique_id=227155507]
+position = Vector2(-1, 94)
+node_a = NodePath("../test_body2")
+node_b = NodePath("../test_body3")
+
+[node name="PinJoint2D3" type="PinJoint2D" parent="test_swing2" unique_id=973543750]
+position = Vector2(0, 166)
+node_a = NodePath("../test_body3")
+node_b = NodePath("../handle")
+
+[node name="test_player" type="RigidBody2D" parent="." unique_id=241119514 groups=["player"]]
+position = Vector2(153, 576)
+lock_rotation = true
+
+[node name="ColorRect" type="ColorRect" parent="test_player" unique_id=119209237]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="test_player" unique_id=233165408]
+shape = SubResource("RectangleShape2D_35wq6")
+
+[node name="floor_ray" type="RayCast2D" parent="test_player" unique_id=1396666070]
+target_position = Vector2(0, 26)
+
+[node name="Button" type="Button" parent="." unique_id=322533432]
+custom_minimum_size = Vector2(50, 50)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = 44.0
+offset_right = 78.0
+offset_bottom = 94.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "1"
+
+[node name="Button3" type="Button" parent="." unique_id=1146297772]
+custom_minimum_size = Vector2(50, 50)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 179.0
+offset_top = 42.0
+offset_right = 229.0
+offset_bottom = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "3"
+
+[node name="Label" type="Label" parent="." unique_id=231813402]
+custom_minimum_size = Vector2(100, 50)
+offset_left = 276.0
+offset_top = 41.0
+offset_right = 376.0
+offset_bottom = 91.0
+
+[connection signal="body_entered" from="test_swing/handle/grip_area" to="test_swing" method="_on_grip_area_body_entered"]
+[connection signal="body_entered" from="test_swing2/handle/grip_area" to="test_swing2" method="_on_grip_area_body_entered"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
