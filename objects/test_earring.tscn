@@ -47,7 +47,7 @@ collision_mask = 0
 texture = ExtResource("3_wlcve")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="part2" unique_id=1543762421]
-position = Vector2(-26, 0)
+position = Vector2(-25, 0)
 shape = SubResource("CircleShape2D_j3yc3")
 
 [node name="part3" type="RigidBody2D" parent="." unique_id=1297012930]

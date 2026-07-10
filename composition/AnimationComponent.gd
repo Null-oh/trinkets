@@ -1,19 +1,28 @@
 class_name AnimationComponent extends Node
 
 @export var parent : RigidBody2D
-
-#debug
-@export var colour : ColorRect
+@export var sprite : AnimatedSprite2D
 
 func _process(delta: float) -> void:
-	match Global.player_state:
-		Global.PlayerState.IDLE:
-			Global.player_colour = Color(0.031, 1.0, 0.0)
-		Global.PlayerState.RUN:
-			Global.player_colour = Color(1.0, 0.0, 0.0)
-		Global.PlayerState.JUMP:
-			Global.player_colour = Color(0.0, 0.15, 1.0)
-		Global.PlayerState.SWING:
-			Global.player_colour = Color(0.967, 1.0, 0.0)
 	
-	colour.color = Global.player_colour
+	if not sprite:
+		return
+	
+	match Global.player_state:
+		
+		Global.PlayerState.IDLE:
+			sprite.play("idle")
+		
+		Global.PlayerState.RUN:
+			sprite.play("run")
+			
+			if parent.linear_velocity.x >= 0:
+				sprite.flip_h = true
+			else:
+				sprite.flip_h = false
+			
+		Global.PlayerState.JUMP:
+			sprite.play("run")
+		
+		Global.PlayerState.SWING:
+			sprite.play("swing")

@@ -9,19 +9,30 @@ func _ready() -> void:
 	floor_ray = subject.get_node("floor_ray")
 	Global.player_state_changed.connect(switch_subject)
 	Global.player_state = Global.PlayerState.IDLE
+	
+	print("player: ", subject)
+	print("ray: ", floor_ray)
+	print("-------")
 
 func switch_subject(new_state: Global.PlayerState, player_ref: RigidBody2D = null) -> void:
 	if new_state == Global.PlayerState.SWING:
 		if Global.swing_handle_ref != null:
 			subject = Global.swing_handle_ref
+			print("handle: ", subject)
+			print("-------")
 		else:
 			print("ERROR: swing_handle_ref is null!")
+			print("-------")
 	else:
 		if player_ref != null:
 			subject = player_ref
 		else:
 			subject = get_tree().get_first_node_in_group("player")
 		floor_ray = subject.get_node("floor_ray")
+		
+		print("player: ", subject)
+		print("ray: ", floor_ray)
+		print("-------")
 
 func _physics_process(delta: float) -> void:
 	
@@ -66,10 +77,14 @@ func _physics_process(delta: float) -> void:
 			Global.player_state = Global.PlayerState.JUMP
 		
 		if Input.is_action_just_pressed("ui_accept") and is_on_floor:
+			
 			subject.linear_velocity.y = Global.JUMP_VELOCITY
 			
 			if Global.player_state != Global.PlayerState.SWING:
 				Global.player_state = Global.PlayerState.JUMP
+			
+			is_on_floor = false
+		
 		
 		var direction := Input.get_axis("ui_left", "ui_right")
 		

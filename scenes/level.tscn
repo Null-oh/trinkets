@@ -3,13 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://cwt7baagiyywx" path="res://media/windows_xp_bliss-wide.jpg" id="1_2q6dc"]
 [ext_resource type="PackedScene" uid="uid://cop4r0oue77bo" path="res://objects/test_earring.tscn" id="3_w8frs"]
 [ext_resource type="Script" uid="uid://wd26msrv2dpy" path="res://composition/InputComponent.gd" id="4_mx8sn"]
-[ext_resource type="Script" uid="uid://b3m0wy6g2xx0t" path="res://composition/AnimationComponent.gd" id="4_ppgk2"]
+[ext_resource type="PackedScene" uid="uid://b8mfcavcibxtr" path="res://player/kiwi.tscn" id="5_ppgk2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_mx8sn"]
 size = Vector2(1980, 20)
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_mx8sn"]
-radius = 20.09975
 
 [node name="Level" type="Node2D" unique_id=1750071193]
 
@@ -43,35 +40,8 @@ position = Vector2(424, 54)
 disable_collision = false
 softness = 1.0
 
-[node name="test_player" type="RigidBody2D" parent="." unique_id=363440246 groups=["player"]]
-position = Vector2(-415, 489)
-lock_rotation = true
-
-[node name="ColorRect" type="ColorRect" parent="test_player" unique_id=557590589]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.967, 1, 0, 1)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="test_player" unique_id=1762831047]
-shape = SubResource("CircleShape2D_mx8sn")
-
-[node name="floor_ray" type="RayCast2D" parent="test_player" unique_id=1440863636]
-target_position = Vector2(0, 26)
-
-[node name="AnimationComponent" type="Node" parent="test_player" unique_id=1660643112 node_paths=PackedStringArray("parent", "colour")]
-script = ExtResource("4_ppgk2")
-parent = NodePath("..")
-colour = NodePath("../ColorRect")
-metadata/_custom_type_script = "uid://b3m0wy6g2xx0t"
+[node name="Kiwi" parent="." unique_id=1760818638 instance=ExtResource("5_ppgk2")]
+position = Vector2(-554, 415)
 
 [editable path="TestEarring"]
 [editable path="TestEarring2"]
